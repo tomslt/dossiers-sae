@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les Petits Pigments · Dossiers</title>
+<meta name="description" content="Les dossiers 1 à 4 de Les Petits Pigments, en PDF.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Les Petits Pigments · Dossiers 1 à 4">
+<meta property="og:description" content="Les quatre dossiers en PDF.">
+<meta name="theme-color" content="#f6f3ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='11' cy='12' r='7' fill='%23d8432b'/%3E%3Ccircle cx='21' cy='12' r='7' fill='%232f4bb3' fill-opacity='.85'/%3E%3Ccircle cx='16' cy='21' r='7' fill='%23c98a2b' fill-opacity='.85'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f6f3ed;
+    --card: #fffdf9;
+    --ink: #1d1b18;
+    --muted: #6f6a62;
+    --line: #e4ded3;
+    --focus: #2f4bb3;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151412;
+      --card: #1e1c19;
+      --ink: #f2efe9;
+      --muted: #a39d93;
+      --line: #322e29;
+      --focus: #8ea2ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 64px 20px 48px;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { width: 100%; max-width: 520px; }
+  .eyebrow {
+    margin: 0 0 12px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  h1 {
+    margin: 0;
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(34px, 9vw, 46px);
+    line-height: 1.08;
+    letter-spacing: -.01em;
+  }
+  .lead { margin: 12px 0 36px; color: var(--muted); }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  a.file {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 16px 16px 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    color: inherit;
+    text-decoration: none;
+    transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+  }
+  a.file:hover {
+    transform: translateY(-1px);
+    border-color: color-mix(in srgb, var(--pig) 45%, var(--line));
+    box-shadow: 0 10px 24px -16px color-mix(in srgb, var(--pig) 70%, transparent);
+  }
+  a.file:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+  .swatch {
+    flex: none;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--pig);
+    background: radial-gradient(circle at 34% 30%, color-mix(in srgb, var(--pig) 62%, #fff) 0, var(--pig) 68%);
+  }
+  .text { flex: 1; min-width: 0; }
+  .name { display: block; font-weight: 650; font-size: 17px; }
+  .meta { display: block; font-size: 14px; color: var(--muted); }
+  .dl {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 13px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+  }
+  .dl svg { width: 16px; height: 16px; }
+  a.file:hover .dl { background: var(--ink); border-color: var(--ink); color: var(--card); }
+  @media (max-width: 400px) {
+    .dl { padding: 9px; }
+    .dl span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    a.file, .dl { transition: none; }
+    a.file:hover { transform: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">SAÉ S5</p>
+  <h1>Les Petits Pigments</h1>
+  <p class="lead">Les quatre dossiers en PDF.</p>
+
+  <ul>
+    <li>
+      <a class="file" style="--pig:#c98a2b" href="dossiers/Les-Petits-Pigments-Dossier-1.pdf" download="Les Petits Pigments - Dossier 1.pdf" type="application/pdf">
+        <span class="swatch" aria-hidden="true"></span>
+        <span class="text"><span class="name">Dossier 1</span><span class="meta">24 pages · 1,4 Mo</span></span>
+        <span class="dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Télécharger</span></span>
+      </a>
+    </li>
+    <li>
+      <a class="file" style="--pig:#2f4bb3" href="dossiers/Les-Petits-Pigments-Dossier-2.pdf" download="Les Petits Pigments - Dossier 2.pdf" type="application/pdf">
+        <span class="swatch" aria-hidden="true"></span>
+        <span class="text"><span class="name">Dossier 2</span><span class="meta">50 pages · 9,2 Mo</span></span>
+        <span class="dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Télécharger</span></span>
+      </a>
+    </li>
+    <li>
+      <a class="file" style="--pig:#d8432b" href="dossiers/Les-Petits-Pigments-Dossier-3.pdf" download="Les Petits Pigments - Dossier 3.pdf" type="application/pdf">
+        <span class="swatch" aria-hidden="true"></span>
+        <span class="text"><span class="name">Dossier 3</span><span class="meta">38 pages · 6,6 Mo</span></span>
+        <span class="dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Télécharger</span></span>
+      </a>
+    </li>
+    <li>
+      <a class="file" style="--pig:#2f7d67" href="dossiers/Les-Petits-Pigments-Dossier-4.pdf" download="Les Petits Pigments - Dossier 4.pdf" type="application/pdf">
+        <span class="swatch" aria-hidden="true"></span>
+        <span class="text"><span class="name">Dossier 4</span><span class="meta">80 pages · 21,5 Mo</span></span>
+        <span class="dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Télécharger</span></span>
+      </a>
+    </li>
+  </ul>
+</main>
+</body>
+</html>
